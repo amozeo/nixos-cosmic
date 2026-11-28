@@ -18,6 +18,7 @@
   udev,
   util-linux,
   xkeyboard_config,
+  zstd,
   nix-update-script,
 }:
 
@@ -57,6 +58,7 @@ rustPlatform.buildRustPackage {
     pipewire
     pulseaudio
     udev
+    zstd
   ];
 
   dontUseJustBuild = true;
