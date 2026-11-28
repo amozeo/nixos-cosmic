@@ -9,8 +9,10 @@
   gtk3,
   just,
   libinput,
+  oniguruma,
   pkg-config,
   stdenv,
+  zstd,
   nix-update-script,
 }:
 
@@ -38,6 +40,8 @@ rustPlatform.buildRustPackage rec {
     libinput
     fontconfig
     freetype
+    oniguruma
+    zstd
   ];
 
   dontUseJustBuild = true;
