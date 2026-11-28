@@ -2,6 +2,7 @@
   lib,
   fetchFromGitHub,
   rustPlatform,
+  aws-lc,
   geoclue2-with-demo-agent,
   libinput,
   libxkbcommon,
@@ -11,6 +12,7 @@
   pipewire,
   udev,
   wayland,
+  zstd,
   nix-update-script,
 }:
 
@@ -35,9 +37,11 @@ rustPlatform.buildRustPackage {
   buildInputs = [
     libinput
     libxkbcommon
+    aws-lc
     openssl
     pipewire
     udev
+    zstd
   ];
 
   env.GEOCLUE_AGENT = "${lib.getLib geoclue2-with-demo-agent}/libexec/geoclue-2.0/demos/agent";
