@@ -3,6 +3,7 @@
   fetchFromGitHub,
   libcosmicAppHook,
   rustPlatform,
+  aws-lc,
   just,
   openssl,
   pkg-config,
@@ -30,6 +31,7 @@ rustPlatform.buildRustPackage {
   ];
 
   buildInputs = [
+    aws-lc
     openssl
   ];
 
