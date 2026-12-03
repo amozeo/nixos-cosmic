@@ -18,6 +18,7 @@
   udev,
   util-linux,
   xkeyboard_config,
+  zstd,
   nix-update-script,
 }:
 
@@ -29,16 +30,16 @@ in
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-settings";
-  version = "1.11.0-unstable-2026-11-06";
+  version = "1.12.0-unstable-2026-11-24";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-settings";
-    rev = "fede96f61107a86438d3eedd694425188ee959e4";
-    hash = "sha256-mcKEfS0ZTKxJ58KkwVdiOIfBBI0oODHziGw3gW3FK1g=";
+    rev = "33991c179a75e736b43488c6fc67af7604b5a3fa";
+    hash = "sha256-Jzm/TNX+zmX0+iYclDWtMSUoOQLhMbEObn969I45xRM=";
   };
 
-  cargoHash = "sha256-qEY70LTjzD6HJrrOJTTSTGHOS1XINWxnnKcbBucu8KE=";
+  cargoHash = "sha256-mLCI1n34nwshhXqMn3ui3+LIEG3r1LPBsOcicbi44BU=";
 
   nativeBuildInputs = [
     libcosmicAppHook'
@@ -57,6 +58,7 @@ rustPlatform.buildRustPackage {
     pipewire
     pulseaudio
     udev
+    zstd
   ];
 
   dontUseJustBuild = true;

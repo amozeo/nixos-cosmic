@@ -6,28 +6,32 @@
   stdenv,
   glib,
   just,
+  zstd,
   nix-update-script,
   shared-mime-info,
 }:
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-files";
-  version = "1.11.0-unstable-2026-11-06";
+  version = "1.12.0-unstable-2026-11-24";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-files";
-    rev = "b2fbce2eb1e62c79a982067c2117cebd9d5adce3";
-    hash = "sha256-Ntu+aZTKQy1p72uohR+jrhNGdVCtj2RG7rMp8Jb5pMs=";
+    rev = "f120c0cc6f994b577e88943f7cd98dd561561400";
+    hash = "sha256-9xl49ICrC+tDcNvvJa4YZxF120Iq0KT2HGBz/qOzHY0=";
   };
 
-  cargoHash = "sha256-G/JLgrCftOvp9AgAvvmHeT+iQazPz2Xx0YvSRSPLMDw=";
+  cargoHash = "sha256-V+bbFnOkaxviQNwMKLpF8taZWjDc9NYfqSyAKdDVYO0=";
 
   nativeBuildInputs = [
     libcosmicAppHook
     just
   ];
-  buildInputs = [ glib ];
+  buildInputs = [
+    glib
+    zstd
+  ];
 
   # TODO: uncomment and remove phases below if these packages can ever be built at the same time
   # NOTE: this causes issues with the desktop instance linking to a window tab when cosmic-files is opened, see <https://github.com/lilyinstarlight/nixos-cosmic/issues/591>

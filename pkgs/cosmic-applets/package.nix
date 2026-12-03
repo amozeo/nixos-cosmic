@@ -18,16 +18,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-applets";
-  version = "1.11.0-unstable-2026-11-07";
+  version = "1.12.0-unstable-2026-11-24";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-applets";
-    rev = "ef6c9e62f64dab0e4a3d03c75d369f75279fea51";
-    hash = "sha256-h3Z2Q63kQ1j8xto+SIK/lyj2m37xrX6zHs8DPrnOLnY=";
+    rev = "c0fca14c85d3f0f2c32065dbc5b3c6382afe89d8";
+    hash = "sha256-cKomlz+eeMpvF26GhZyK1bO1SF/lI8sCs18li/XSMNk=";
   };
 
-  cargoHash = "sha256-8KgAt3HrdVnjTjzzQ+4L5oD2HOuCqNHiII5I2wfgUuE=";
+  cargoHash = "sha256-F/wTGZH7ojnw39pu0sAMXlE+AN4rcCDmQMhxshtgXk4=";
 
   nativeBuildInputs = [
     libcosmicAppHook

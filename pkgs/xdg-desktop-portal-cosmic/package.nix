@@ -11,21 +11,22 @@
   pipewire,
   pkg-config,
   gst_all_1,
+  zstd,
   nix-update-script,
 }:
 
 rustPlatform.buildRustPackage rec {
   pname = "xdg-desktop-portal-cosmic";
-  version = "1.11.0-unstable-2026-11-07";
+  version = "1.12.0-unstable-2026-11-24";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "xdg-desktop-portal-cosmic";
-    rev = "f25d7717e7b8fa8d7757659855e39948cbff88e5";
-    hash = "sha256-AcaB7CQuus43vZs7ved05ZlybK92FR2CltLrcqKgpso=";
+    rev = "e046d1f29669e24d76fa7042e88e91dca8cdb782";
+    hash = "sha256-GP9IQ5U1qdLt8UJTO4F4cCwcYGS7qDCfVlfN55agzq4=";
   };
 
-  cargoHash = "sha256-vJHcKuguvZx4HFD5z9eGvXELEzfKDBoXRDCVKWiuM28=";
+  cargoHash = "sha256-WaPa5at4IYjXa2ti4ni4kmbK8SCF59KOPsXz6RFLEJ4=";
 
   separateDebugInfo = true;
 
@@ -39,6 +40,7 @@ rustPlatform.buildRustPackage rec {
   buildInputs = [
     (if libgbm != null then libgbm else mesa)
     pipewire
+    zstd
   ];
   checkInputs = [ gst_all_1.gstreamer ];
 
