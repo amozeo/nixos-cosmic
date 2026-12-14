@@ -16,16 +16,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-store";
-  version = "1.12.0-unstable-2026-11-24";
+  version = "1.12.0-unstable-2026-12-11";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-store";
-    rev = "9a89876261fda1db95f9cf03b6d8f852efa8d0be";
-    hash = "sha256-wS+gbl3fyKbZoxH90cabUkPej2DraUweHNWb4TxHy1U=";
+    rev = "1fc9007216325d19fafa87037453e79ca25b3592";
+    hash = "sha256-m5lRA2jO/4fc6F0gCEZzBdC1TEGVbxtCnSiLdhyZEYI=";
   };
 
-  cargoHash = "sha256-E+IN4PkloEUS+grms9tBseFiAem6l7/cAL7N5zFJ2/k=";
+  cargoHash = "sha256-j3kOxlIx+LMDfa8sHOc1RmMi2+YVXezwQ7EdSzsAWtM=";
 
   nativeBuildInputs = [
     libcosmicAppHook
