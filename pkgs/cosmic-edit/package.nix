@@ -18,16 +18,16 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "cosmic-edit";
-  version = "1.12.0-unstable-2026-11-24";
+  version = "1.12.0-unstable-2026-12-12";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-edit";
-    rev = "a741508e8465b2aea6a5496b93b329f148487aed";
-    hash = "sha256-z5nkHFcJZS0Kug4mbF7faxQtKKiqhR30Qher1TJW6vI=";
+    rev = "6af05023c17178c96834ec05dd286329100a4f45";
+    hash = "sha256-6KlYUZTWAoL8q4J5PyclkG9JeyyZloOIrie62xZg5Uw=";
   };
 
-  cargoHash = "sha256-RuGN4dQfEj+CR4duXiD/JOMBOu8vJlORq7Ub2juYH80=";
+  cargoHash = "sha256-gpVhcC9wPjGtCCSNgLioI2YCu6n9L0yNG3x9c620Swg=";
 
   nativeBuildInputs = [
     libcosmicAppHook
